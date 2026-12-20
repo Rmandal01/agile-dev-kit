@@ -32,7 +32,7 @@ Read only the file for the task at hand:
 ## Core loop for a bug
 
 1. **Report** it in the standard format (`bugs.md`) when it will be tracked or shared; otherwise just note symptom, expected and actual.
-2. **Reproduce** with a failing automated test *before* touching the fix. No repro = no fix; guessing ships a second bug.
+2. **Reproduce** with a failing automated test *before* touching the fix. No repro = no fix; guessing ships a second bug. (Can't reproduce? See `bugs.md` — a small tested guard against data loss is allowed, labelled as a guard.)
 3. **Root cause.** When the cause isn't obvious after reading the code (several suspects, intermittent, or a first fix didn't hold) and `superpowers:systematic-debugging` is available, use it. The other `superpowers:` skills mentioned here are likewise optional: load them when the work is big enough to benefit, not for a one-line fix.
 4. **Fix** surgically (`antivibecode`: smallest change at the root cause, no drive-by refactors) until the repro test passes, then run the regression set.
 5. **Done check** (`done.md`).

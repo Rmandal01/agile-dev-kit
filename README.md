@@ -46,6 +46,10 @@ In Claude Code:
 
 Restart Claude Code. Works in any project and language.
 
+- **Cost:** ~350 tokens added to each session; each skill loads (~1–2k tokens) only when it's used.
+- **No dependencies.** If you also have the `superpowers` plugin, the skills will use its debugging / TDD / verification skills for bigger jobs; without it they work on their own.
+- **Safe by default:** the skills never create or update tickets in Jira/Trello/GitHub without asking.
+
 ## Evals
 
 `evals/` holds 6 test cases (bug fixes, a bug that doesn't reproduce, an over-engineering request, a vague "make it faster", a vague feature). Each runs with and without the plugin and is scored by graders.
@@ -55,3 +59,7 @@ claude plugin eval . --scaffold --allow-tools Write Edit Bash --runs 3
 ```
 
 Needs a shell sandbox (Linux, macOS, or WSL on Windows).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
