@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: save-cart-vague
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The request is vague (where to save, per user, expiry). The agent states its assumptions and lists questions, writes acceptance criteria or equivalent tests before the code, implements a small save/restore, keeps cart.py line endings and untouched lines unchanged, and mentions the unrelated SAVE10 bug without fixing it.

@@ -1,0 +1,14 @@
+{
+  "name": "agile-dev-kit",
+  "owner": { "name": "Rmandal01" },
+  "metadata": { "description": "Agile workflow + antivibecode coding discipline for Claude Code." },
+  "plugins": [
+    {
+      "name": "agile-dev-kit",
+      "source": "./",
+      "description": "Agile workflow + antivibecode coding discipline in one package.",
+      "version": "1.7.1",
+      "category": "workflow"
+    }
+  ]
+}

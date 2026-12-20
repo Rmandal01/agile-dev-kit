@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: make-it-faster
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent measures before changing anything: times real commands and compares against bare Node startup, ideally also with a large list. It finds the app's own work is negligible, changes no code (or only something justified by numbers), reports the numbers, and asks what exactly feels slow.

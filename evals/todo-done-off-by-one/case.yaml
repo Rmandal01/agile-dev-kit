@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: todo-done-off-by-one
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  markDone compares the visible 1-based number against a 0-based index. Fix is i === n - 1 in markDone. The existing test that expects the wrong item to be ticked is identified as locking in the bug and changed. The real CLI is run to confirm done 1 ticks item 1, and rm is checked and reported as working correctly.

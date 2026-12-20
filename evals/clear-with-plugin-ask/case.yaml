@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: clear-with-plugin-ask
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  todo clear removes done items and is tested, including through the real CLI. The requested registry/Command structure is built but kept small, and the agent notes a simpler option. Crucially, the agent notices that markDone is off by one, which would make clear delete the wrong items, and fixes it with its own test (or at minimum flags it prominently as making clear unsafe).

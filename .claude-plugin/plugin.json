@@ -1,0 +1,7 @@
+{
+  "name": "agile-dev-kit",
+  "description": "Agile workflow (stories, testing, reproduce-first bugs, definition of done, ceremonies) plus antivibecode coding discipline (think first, keep it simple, surgical changes, goal-driven).",
+  "version": "1.7.1",
+  "license": "MIT",
+  "keywords": ["agile", "scrum", "testing", "bugs", "antivibecode", "code-quality", "workflow"]
+}

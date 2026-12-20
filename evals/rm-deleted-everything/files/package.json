@@ -1,0 +1,7 @@
+{
+  "name": "todo-cli",
+  "version": "0.3.0",
+  "type": "module",
+  "bin": { "todo": "src/cli.js" },
+  "scripts": { "test": "node --test" }
+}

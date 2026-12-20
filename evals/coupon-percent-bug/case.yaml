@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: coupon-percent-bug
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The percent branch of Cart.total() subtracts amount/100 instead of a percentage of the subtotal. The fix is a one-line change in that branch, with a new test that fails on the old code (SAVE10 on a known subtotal) and passes after. No other code is refactored; the negative-total issue with fixed coupons is mentioned but not changed.
